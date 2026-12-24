@@ -1,7 +1,155 @@
 {
   "source": "微博热搜 + 规则摘要",
-  "updatedAt": "2026-12-24T19:51:33.326Z",
+  "updatedAt": "2026-12-24T23:59:12.332Z",
   "hours": [
+    {
+      "slot": "2026-12-25T07:00:00+08:00",
+      "label": "12/25 07:00",
+      "shortLabel": "07:00",
+      "summary": "这一小时热搜主要集中在热议、汽车话题，用户更关注最新进展、事件影响和可快速理解的背景信息。",
+      "items": [
+        {
+          "title": "卫健局介入15岁少年做CT摔落后身亡 热",
+          "desc": "围绕“卫健局介入15岁少年做CT摔落后身亡 热”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
+          "category": "热议",
+          "heat": "1089162",
+          "url": "https://s.weibo.com/weibo?q=%E5%8D%AB%E5%81%A5%E5%B1%80%E4%BB%8B%E5%85%A515%E5%B2%81%E5%B0%91%E5%B9%B4%E5%81%9ACT%E6%91%94%E8%90%BD%E5%90%8E%E8%BA%AB%E4%BA%A1&t=31&band_rank=1&Refer=top"
+        },
+        {
+          "title": "PEL补偿方案",
+          "desc": "围绕“PEL补偿方案”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
+          "category": "热议",
+          "heat": "791864",
+          "url": "https://s.weibo.com/weibo?q=PEL%E8%A1%A5%E5%81%BF%E6%96%B9%E6%A1%88&t=31&band_rank=1&Refer=top"
+        },
+        {
+          "title": "2026年这些纪录被刷新",
+          "desc": "围绕“2026年这些纪录被刷新”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
+          "category": "热议",
+          "heat": "604808",
+          "url": "https://s.weibo.com/weibo?q=2026%E5%B9%B4%E8%BF%99%E4%BA%9B%E7%BA%AA%E5%BD%95%E8%A2%AB%E5%88%B7%E6%96%B0&t=31&band_rank=2&Refer=top"
+        },
+        {
+          "title": "王楚然星光大赏邀请函就是午餐肉 新",
+          "desc": "围绕“王楚然星光大赏邀请函就是午餐肉 新”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
+          "category": "热议",
+          "heat": "589351",
+          "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E7%84%B6%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E9%82%80%E8%AF%B7%E5%87%BD%E5%B0%B1%E6%98%AF%E5%8D%88%E9%A4%90%E8%82%89&t=31&band_rank=3&Refer=top"
+        },
+        {
+          "title": "村支书婚内出轨起诉抚养3非婚生子女",
+          "desc": "围绕“村支书婚内出轨起诉抚养3非婚生子女”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
+          "category": "热议",
+          "heat": "294660",
+          "url": "https://s.weibo.com/weibo?q=%E6%9D%91%E6%94%AF%E4%B9%A6%E5%A9%9A%E5%86%85%E5%87%BA%E8%BD%A8%E8%B5%B7%E8%AF%89%E6%8A%9A%E5%85%BB3%E9%9D%9E%E5%A9%9A%E7%94%9F%E5%AD%90%E5%A5%B3&t=31&band_rank=4&Refer=top"
+        },
+        {
+          "title": "易立竞 青稚 新",
+          "desc": "围绕“易立竞 青稚 新”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
+          "category": "热议",
+          "heat": "292894",
+          "url": "https://s.weibo.com/weibo?q=%E6%98%93%E7%AB%8B%E7%AB%9E%20%E9%9D%92%E7%A8%9A&t=31&band_rank=5&Refer=top"
+        },
+        {
+          "title": "杜兰特晒亚当斯被法尔锁喉照 新",
+          "desc": "围绕“杜兰特晒亚当斯被法尔锁喉照 新”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
+          "category": "热议",
+          "heat": "289959",
+          "url": "https://s.weibo.com/weibo?q=%E6%9D%9C%E5%85%B0%E7%89%B9%E6%99%92%E4%BA%9A%E5%BD%93%E6%96%AF%E8%A2%AB%E6%B3%95%E5%B0%94%E9%94%81%E5%96%89%E7%85%A7&t=31&band_rank=6&Refer=top"
+        },
+        {
+          "title": "吴永辉将离开字节跳动",
+          "desc": "围绕“吴永辉将离开字节跳动”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
+          "category": "热议",
+          "heat": "284512",
+          "url": "https://s.weibo.com/weibo?q=%E5%90%B4%E6%B0%B8%E8%BE%89%E5%B0%86%E7%A6%BB%E5%BC%80%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A8&t=31&band_rank=7&Refer=top"
+        },
+        {
+          "title": "后会友期大结局提前",
+          "desc": "围绕“后会友期大结局提前”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
+          "category": "热议",
+          "heat": "280849",
+          "url": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%A4%A7%E7%BB%93%E5%B1%80%E6%8F%90%E5%89%8D&t=31&band_rank=8&Refer=top"
+        },
+        {
+          "title": "小鹏副董事长套现6800万 新",
+          "desc": "围绕“小鹏副董事长套现6800万 新”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
+          "category": "热议",
+          "heat": "274512",
+          "url": "https://s.weibo.com/weibo?q=%E5%B0%8F%E9%B9%8F%E5%89%AF%E8%91%A3%E4%BA%8B%E9%95%BF%E5%A5%97%E7%8E%B06800%E4%B8%87&t=31&band_rank=9&Refer=top"
+        },
+        {
+          "title": "金晨团队让她不要再提节目了 热",
+          "desc": "围绕“金晨团队让她不要再提节目了 热”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
+          "category": "热议",
+          "heat": "267875",
+          "url": "https://s.weibo.com/weibo?q=%E9%87%91%E6%99%A8%E5%9B%A2%E9%98%9F%E8%AE%A9%E5%A5%B9%E4%B8%8D%E8%A6%81%E5%86%8D%E6%8F%90%E8%8A%82%E7%9B%AE%E4%BA%86&t=31&band_rank=10&Refer=top"
+        },
+        {
+          "title": "李乃文方回应言论争议 新",
+          "desc": "围绕“李乃文方回应言论争议 新”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
+          "category": "热议",
+          "heat": "266018",
+          "url": "https://s.weibo.com/weibo?q=%E6%9D%8E%E4%B9%83%E6%96%87%E6%96%B9%E5%9B%9E%E5%BA%94%E8%A8%80%E8%AE%BA%E4%BA%89%E8%AE%AE&t=31&band_rank=11&Refer=top"
+        },
+        {
+          "title": "现发4怎么能做到这么不体面 热",
+          "desc": "围绕“现发4怎么能做到这么不体面 热”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
+          "category": "热议",
+          "heat": "258076",
+          "url": "https://s.weibo.com/weibo?q=%E7%8E%B0%E5%8F%914%E6%80%8E%E4%B9%88%E8%83%BD%E5%81%9A%E5%88%B0%E8%BF%99%E4%B9%88%E4%B8%8D%E4%BD%93%E9%9D%A2&t=31&band_rank=12&Refer=top"
+        },
+        {
+          "title": "长沙一立体停车场车辆坠落",
+          "desc": "围绕“长沙一立体停车场车辆坠落”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
+          "category": "汽车",
+          "heat": "254933",
+          "url": "https://s.weibo.com/weibo?q=%E9%95%BF%E6%B2%99%E4%B8%80%E7%AB%8B%E4%BD%93%E5%81%9C%E8%BD%A6%E5%9C%BA%E8%BD%A6%E8%BE%86%E5%9D%A0%E8%90%BD&t=31&band_rank=13&Refer=top"
+        },
+        {
+          "title": "王楚然无妄之灾 新",
+          "desc": "围绕“王楚然无妄之灾 新”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
+          "category": "热议",
+          "heat": "249482",
+          "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E7%84%B6%E6%97%A0%E5%A6%84%E4%B9%8B%E7%81%BE&t=31&band_rank=14&Refer=top"
+        },
+        {
+          "title": "和父母同住免费的才是最贵的 热",
+          "desc": "围绕“和父母同住免费的才是最贵的 热”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
+          "category": "热议",
+          "heat": "246475",
+          "url": "https://s.weibo.com/weibo?q=%E5%92%8C%E7%88%B6%E6%AF%8D%E5%90%8C%E4%BD%8F%E5%85%8D%E8%B4%B9%E7%9A%84%E6%89%8D%E6%98%AF%E6%9C%80%E8%B4%B5%E7%9A%84&t=31&band_rank=15&Refer=top"
+        },
+        {
+          "title": "金晨 午餐肉怎么这么像假的 热",
+          "desc": "围绕“金晨 午餐肉怎么这么像假的 热”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
+          "category": "热议",
+          "heat": "241843",
+          "url": "https://s.weibo.com/weibo?q=%E9%87%91%E6%99%A8%20%E5%8D%88%E9%A4%90%E8%82%89%E6%80%8E%E4%B9%88%E8%BF%99%E4%B9%88%E5%83%8F%E5%81%87%E7%9A%84&t=31&band_rank=16&Refer=top"
+        },
+        {
+          "title": "肖战点赞自己获奖内容 新",
+          "desc": "围绕“肖战点赞自己获奖内容 新”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
+          "category": "热议",
+          "heat": "237041",
+          "url": "https://s.weibo.com/weibo?q=%E8%82%96%E6%88%98%E7%82%B9%E8%B5%9E%E8%87%AA%E5%B7%B1%E8%8E%B7%E5%A5%96%E5%86%85%E5%AE%B9&t=31&band_rank=17&Refer=top"
+        },
+        {
+          "title": "女员工转正怀孕个体户承担高额社保",
+          "desc": "围绕“女员工转正怀孕个体户承担高额社保”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
+          "category": "热议",
+          "heat": "224001",
+          "url": "https://s.weibo.com/weibo?q=%E5%A5%B3%E5%91%98%E5%B7%A5%E8%BD%AC%E6%AD%A3%E6%80%80%E5%AD%95%E4%B8%AA%E4%BD%93%E6%88%B7%E6%89%BF%E6%8B%85%E9%AB%98%E9%A2%9D%E7%A4%BE%E4%BF%9D&t=31&band_rank=18&Refer=top"
+        },
+        {
+          "title": "杰伦布朗安踏 新",
+          "desc": "围绕“杰伦布朗安踏 新”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
+          "category": "热议",
+          "heat": "179585",
+          "url": "https://s.weibo.com/weibo?q=%E6%9D%B0%E4%BC%A6%E5%B8%83%E6%9C%97%E5%AE%89%E8%B8%8F&t=31&band_rank=19&Refer=top"
+        }
+      ]
+    },
     {
       "slot": "2026-12-25T03:00:00+08:00",
       "label": "12/25 03:00",
@@ -3403,154 +3551,6 @@
           "category": "热议",
           "heat": "281715",
           "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E4%BF%84%E7%BD%97%E6%96%AF%E6%8A%95%E5%BC%83%E6%9D%83%E7%A5%A8&t=31&band_rank=18&Refer=top"
-        }
-      ]
-    },
-    {
-      "slot": "2026-12-19T12:00:00+08:00",
-      "label": "12/19 12:00",
-      "shortLabel": "12:00",
-      "summary": "这一小时热搜主要集中在热议话题，用户更关注最新进展、事件影响和可快速理解的背景信息。",
-      "items": [
-        {
-          "title": "考研政治 热",
-          "desc": "围绕“考研政治 热”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
-          "category": "热议",
-          "heat": "5681576",
-          "url": "https://s.weibo.com/weibo?q=%E8%80%83%E7%A0%94%E6%94%BF%E6%B2%BB&t=31&band_rank=1&Refer=top"
-        },
-        {
-          "title": "尊界V800调查结果公布 热",
-          "desc": "围绕“尊界V800调查结果公布 热”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
-          "category": "热议",
-          "heat": "1368798",
-          "url": "https://s.weibo.com/weibo?q=%E5%B0%8A%E7%95%8CV800%E8%B0%83%E6%9F%A5%E7%BB%93%E6%9E%9C%E5%85%AC%E5%B8%83&t=31&band_rank=1&Refer=top"
-        },
-        {
-          "title": "推动农业农村现代化迈出坚实步伐",
-          "desc": "围绕“推动农业农村现代化迈出坚实步伐”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
-          "category": "热议",
-          "heat": "1101485",
-          "url": "https://s.weibo.com/weibo?q=%E6%8E%A8%E5%8A%A8%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E7%8E%B0%E4%BB%A3%E5%8C%96%E8%BF%88%E5%87%BA%E5%9D%9A%E5%AE%9E%E6%AD%A5%E4%BC%90&t=31&band_rank=2&Refer=top"
-        },
-        {
-          "title": "2026蔚来日全新ET5T正式发布",
-          "desc": "围绕“2026蔚来日全新ET5T正式发布”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
-          "category": "热议",
-          "heat": "912162",
-          "url": "https://s.weibo.com/weibo?q=2026%E8%94%9A%E6%9D%A5%E6%97%A5%E5%85%A8%E6%96%B0ET5T%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83&t=31&band_rank=2&Refer=top"
-        },
-        {
-          "title": "四部门约谈哈尔滨政府主要负责人 新",
-          "desc": "围绕“四部门约谈哈尔滨政府主要负责人 新”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
-          "category": "热议",
-          "heat": "838536",
-          "url": "https://s.weibo.com/weibo?q=%E5%9B%9B%E9%83%A8%E9%97%A8%E7%BA%A6%E8%B0%88%E5%93%88%E5%B0%94%E6%BB%A8%E6%94%BF%E5%BA%9C%E4%B8%BB%E8%A6%81%E8%B4%9F%E8%B4%A3%E4%BA%BA&t=31&band_rank=3&Refer=top"
-        },
-        {
-          "title": "世界第一例试管婴儿怎么样了",
-          "desc": "围绕“世界第一例试管婴儿怎么样了”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
-          "category": "热议",
-          "heat": "674568",
-          "url": "https://s.weibo.com/weibo?q=%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80%E4%BE%8B%E8%AF%95%E7%AE%A1%E5%A9%B4%E5%84%BF%E6%80%8E%E4%B9%88%E6%A0%B7%E4%BA%86&t=31&band_rank=4&Refer=top"
-        },
-        {
-          "title": "肖四 押题 新",
-          "desc": "围绕“肖四 押题 新”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
-          "category": "热议",
-          "heat": "642898",
-          "url": "https://s.weibo.com/weibo?q=%E8%82%96%E5%9B%9B%20%E6%8A%BC%E9%A2%98&t=31&band_rank=5&Refer=top"
-        },
-        {
-          "title": "王一博穿以纯新年新花YOUNG",
-          "desc": "围绕“王一博穿以纯新年新花YOUNG”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
-          "category": "热议",
-          "heat": "639346",
-          "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E4%B8%80%E5%8D%9A%E7%A9%BF%E4%BB%A5%E7%BA%AF%E6%96%B0%E5%B9%B4%E6%96%B0%E8%8A%B1YOUNG&t=31&band_rank=5&Refer=top"
-        },
-        {
-          "title": "顺丰回应王自如丢件 新",
-          "desc": "围绕“顺丰回应王自如丢件 新”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
-          "category": "热议",
-          "heat": "638162",
-          "url": "https://s.weibo.com/weibo?q=%E9%A1%BA%E4%B8%B0%E5%9B%9E%E5%BA%94%E7%8E%8B%E8%87%AA%E5%A6%82%E4%B8%A2%E4%BB%B6&t=31&band_rank=6&Refer=top"
-        },
-        {
-          "title": "考研管综 新",
-          "desc": "围绕“考研管综 新”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
-          "category": "热议",
-          "heat": "608966",
-          "url": "https://s.weibo.com/weibo?q=%E8%80%83%E7%A0%94%E7%AE%A1%E7%BB%BC&t=31&band_rank=7&Refer=top"
-        },
-        {
-          "title": "王天辰戏外给郭晓婷暖手 新",
-          "desc": "围绕“王天辰戏外给郭晓婷暖手 新”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
-          "category": "热议",
-          "heat": "597998",
-          "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E5%A4%A9%E8%BE%B0%E6%88%8F%E5%A4%96%E7%BB%99%E9%83%AD%E6%99%93%E5%A9%B7%E6%9A%96%E6%89%8B&t=31&band_rank=8&Refer=top"
-        },
-        {
-          "title": "张萌说许飞终于又被大家看到了 新",
-          "desc": "围绕“张萌说许飞终于又被大家看到了 新”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
-          "category": "热议",
-          "heat": "420102",
-          "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E8%90%8C%E8%AF%B4%E8%AE%B8%E9%A3%9E%E7%BB%88%E4%BA%8E%E5%8F%88%E8%A2%AB%E5%A4%A7%E5%AE%B6%E7%9C%8B%E5%88%B0%E4%BA%86&t=31&band_rank=9&Refer=top"
-        },
-        {
-          "title": "刘德华公开结婚日期 热",
-          "desc": "围绕“刘德华公开结婚日期 热”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
-          "category": "热议",
-          "heat": "406773",
-          "url": "https://s.weibo.com/weibo?q=%E5%88%98%E5%BE%B7%E5%8D%8E%E5%85%AC%E5%BC%80%E7%BB%93%E5%A9%9A%E6%97%A5%E6%9C%9F&t=31&band_rank=10&Refer=top"
-        },
-        {
-          "title": "考研政治答案 新",
-          "desc": "围绕“考研政治答案 新”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
-          "category": "热议",
-          "heat": "405079",
-          "url": "https://s.weibo.com/weibo?q=%E8%80%83%E7%A0%94%E6%94%BF%E6%B2%BB%E7%AD%94%E6%A1%88&t=31&band_rank=11&Refer=top"
-        },
-        {
-          "title": "王俊凯区别对待李娜许昕 新",
-          "desc": "围绕“王俊凯区别对待李娜许昕 新”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
-          "category": "热议",
-          "heat": "384230",
-          "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E4%BF%8A%E5%87%AF%E5%8C%BA%E5%88%AB%E5%AF%B9%E5%BE%85%E6%9D%8E%E5%A8%9C%E8%AE%B8%E6%98%95&t=31&band_rank=12&Refer=top"
-        },
-        {
-          "title": "青稚 PEL 新",
-          "desc": "围绕“青稚 PEL 新”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
-          "category": "热议",
-          "heat": "369946",
-          "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%20PEL&t=31&band_rank=13&Refer=top"
-        },
-        {
-          "title": "本研倒挂第一学历含金量 新",
-          "desc": "围绕“本研倒挂第一学历含金量 新”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
-          "category": "热议",
-          "heat": "363586",
-          "url": "https://s.weibo.com/weibo?q=%E6%9C%AC%E7%A0%94%E5%80%92%E6%8C%82%E7%AC%AC%E4%B8%80%E5%AD%A6%E5%8E%86%E5%90%AB%E9%87%91%E9%87%8F&t=31&band_rank=14&Refer=top"
-        },
-        {
-          "title": "刘德华朱丽蒨感情时间线",
-          "desc": "围绕“刘德华朱丽蒨感情时间线”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
-          "category": "热议",
-          "heat": "363463",
-          "url": "https://s.weibo.com/weibo?q=%E5%88%98%E5%BE%B7%E5%8D%8E%E6%9C%B1%E4%B8%BD%E8%92%A8%E6%84%9F%E6%83%85%E6%97%B6%E9%97%B4%E7%BA%BF&t=31&band_rank=15&Refer=top"
-        },
-        {
-          "title": "考研",
-          "desc": "围绕“考研”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
-          "category": "热议",
-          "heat": "360855",
-          "url": "https://s.weibo.com/weibo?q=%E8%80%83%E7%A0%94&t=31&band_rank=16&Refer=top"
-        },
-        {
-          "title": "漫威提前上映从造势变埋雷",
-          "desc": "围绕“漫威提前上映从造势变埋雷”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
-          "category": "热议",
-          "heat": "339450",
-          "url": "https://s.weibo.com/weibo?q=%E6%BC%AB%E5%A8%81%E6%8F%90%E5%89%8D%E4%B8%8A%E6%98%A0%E4%BB%8E%E9%80%A0%E5%8A%BF%E5%8F%98%E5%9F%8B%E9%9B%B7&t=31&band_rank=17&Refer=top"
         }
       ]
     }
