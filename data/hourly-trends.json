@@ -1,7 +1,155 @@
 {
   "source": "微博热搜 + 规则摘要",
-  "updatedAt": "2027-01-01T16:28:52.960Z",
+  "updatedAt": "2027-01-01T22:36:56.822Z",
   "hours": [
+    {
+      "slot": "2027-01-02T06:00:00+08:00",
+      "label": "01/02 06:00",
+      "shortLabel": "06:00",
+      "summary": "这一小时热搜主要集中在热议、文旅、影视话题，用户更关注最新进展、事件影响和可快速理解的背景信息。",
+      "items": [
+        {
+          "title": "3.5亿台iPhone或面临威胁",
+          "desc": "围绕“3.5亿台iPhone或面临威胁”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
+          "category": "热议",
+          "heat": "442594",
+          "url": "https://s.weibo.com/weibo?q=3.5%E4%BA%BF%E5%8F%B0iPhone%E6%88%96%E9%9D%A2%E4%B8%B4%E5%A8%81%E8%83%81&t=31&band_rank=1&Refer=top"
+        },
+        {
+          "title": "皮卡晨50万年薪入职新景区",
+          "desc": "围绕“皮卡晨50万年薪入职新景区”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
+          "category": "文旅",
+          "heat": "328646",
+          "url": "https://s.weibo.com/weibo?q=%E7%9A%AE%E5%8D%A1%E6%99%A850%E4%B8%87%E5%B9%B4%E8%96%AA%E5%85%A5%E8%81%8C%E6%96%B0%E6%99%AF%E5%8C%BA&t=31&band_rank=1&Refer=top"
+        },
+        {
+          "title": "足迹2026",
+          "desc": "围绕“足迹2026”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
+          "category": "热议",
+          "heat": "252357",
+          "url": "https://s.weibo.com/weibo?q=%E8%B6%B3%E8%BF%B92026&t=31&band_rank=2&Refer=top"
+        },
+        {
+          "title": "贾玲隔两三天才回刘德华微信 热",
+          "desc": "围绕“贾玲隔两三天才回刘德华微信 热”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
+          "category": "热议",
+          "heat": "242932",
+          "url": "https://s.weibo.com/weibo?q=%E8%B4%BE%E7%8E%B2%E9%9A%94%E4%B8%A4%E4%B8%89%E5%A4%A9%E6%89%8D%E5%9B%9E%E5%88%98%E5%BE%B7%E5%8D%8E%E5%BE%AE%E4%BF%A1&t=31&band_rank=3&Refer=top"
+        },
+        {
+          "title": "睡觉并非越早越好",
+          "desc": "围绕“睡觉并非越早越好”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
+          "category": "热议",
+          "heat": "106904",
+          "url": "https://s.weibo.com/weibo?q=%E7%9D%A1%E8%A7%89%E5%B9%B6%E9%9D%9E%E8%B6%8A%E6%97%A9%E8%B6%8A%E5%A5%BD&t=31&band_rank=4&Refer=top"
+        },
+        {
+          "title": "张一山方声明",
+          "desc": "围绕“张一山方声明”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
+          "category": "热议",
+          "heat": "64224",
+          "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E4%B8%80%E5%B1%B1%E6%96%B9%E5%A3%B0%E6%98%8E&t=31&band_rank=5&Refer=top"
+        },
+        {
+          "title": "129万抗癌针纳入医保后患者自付10万",
+          "desc": "围绕“129万抗癌针纳入医保后患者自付10万”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
+          "category": "热议",
+          "heat": "63696",
+          "url": "https://s.weibo.com/weibo?q=129%E4%B8%87%E6%8A%97%E7%99%8C%E9%92%88%E7%BA%B3%E5%85%A5%E5%8C%BB%E4%BF%9D%E5%90%8E%E6%82%A3%E8%80%85%E8%87%AA%E4%BB%9810%E4%B8%87&t=31&band_rank=6&Refer=top"
+        },
+        {
+          "title": "第18届澳门国际电影节金莲花奖提名 新",
+          "desc": "围绕“第18届澳门国际电影节金莲花奖提名 新”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
+          "category": "影视",
+          "heat": "62996",
+          "url": "https://s.weibo.com/weibo?q=%E7%AC%AC18%E5%B1%8A%E6%BE%B3%E9%97%A8%E5%9B%BD%E9%99%85%E7%94%B5%E5%BD%B1%E8%8A%82%E9%87%91%E8%8E%B2%E8%8A%B1%E5%A5%96%E6%8F%90%E5%90%8D&t=31&band_rank=7&Refer=top"
+        },
+        {
+          "title": "活明白的人开始松弛过年了",
+          "desc": "围绕“活明白的人开始松弛过年了”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
+          "category": "热议",
+          "heat": "61851",
+          "url": "https://s.weibo.com/weibo?q=%E6%B4%BB%E6%98%8E%E7%99%BD%E7%9A%84%E4%BA%BA%E5%BC%80%E5%A7%8B%E6%9D%BE%E5%BC%9B%E8%BF%87%E5%B9%B4%E4%BA%86&t=31&band_rank=8&Refer=top"
+        },
+        {
+          "title": "复仇者联盟5泄露",
+          "desc": "围绕“复仇者联盟5泄露”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
+          "category": "热议",
+          "heat": "61048",
+          "url": "https://s.weibo.com/weibo?q=%E5%A4%8D%E4%BB%87%E8%80%85%E8%81%94%E7%9B%9F5%E6%B3%84%E9%9C%B2&t=31&band_rank=9&Refer=top"
+        },
+        {
+          "title": "女子怀孕36周做一大桌菜老公夸厉害 热",
+          "desc": "围绕“女子怀孕36周做一大桌菜老公夸厉害 热”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
+          "category": "热议",
+          "heat": "60304",
+          "url": "https://s.weibo.com/weibo?q=%E5%A5%B3%E5%AD%90%E6%80%80%E5%AD%9536%E5%91%A8%E5%81%9A%E4%B8%80%E5%A4%A7%E6%A1%8C%E8%8F%9C%E8%80%81%E5%85%AC%E5%A4%B8%E5%8E%89%E5%AE%B3&t=31&band_rank=10&Refer=top"
+        },
+        {
+          "title": "周深演唱会获得吉尼斯世界纪录",
+          "desc": "围绕“周深演唱会获得吉尼斯世界纪录”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
+          "category": "娱乐",
+          "heat": "59510",
+          "url": "https://s.weibo.com/weibo?q=%E5%91%A8%E6%B7%B1%E6%BC%94%E5%94%B1%E4%BC%9A%E8%8E%B7%E5%BE%97%E5%90%89%E5%B0%BC%E6%96%AF%E4%B8%96%E7%95%8C%E7%BA%AA%E5%BD%95&t=31&band_rank=11&Refer=top"
+        },
+        {
+          "title": "邓超瘸了",
+          "desc": "围绕“邓超瘸了”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
+          "category": "热议",
+          "heat": "53590",
+          "url": "https://s.weibo.com/weibo?q=%E9%82%93%E8%B6%85%E7%98%B8%E4%BA%86&t=31&band_rank=12&Refer=top"
+        },
+        {
+          "title": "3c",
+          "desc": "围绕“3c”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
+          "category": "热议",
+          "heat": "50788",
+          "url": "https://s.weibo.com/weibo?q=3c&t=31&band_rank=13&Refer=top"
+        },
+        {
+          "title": "曝张元英晒荞麦面照在金泰亨家里",
+          "desc": "围绕“曝张元英晒荞麦面照在金泰亨家里”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
+          "category": "热议",
+          "heat": "44553",
+          "url": "https://s.weibo.com/weibo?q=%E6%9B%9D%E5%BC%A0%E5%85%83%E8%8B%B1%E6%99%92%E8%8D%9E%E9%BA%A6%E9%9D%A2%E7%85%A7%E5%9C%A8%E9%87%91%E6%B3%B0%E4%BA%A8%E5%AE%B6%E9%87%8C&t=31&band_rank=14&Refer=top"
+        },
+        {
+          "title": "肖战听labubu唱歌笑了",
+          "desc": "围绕“肖战听labubu唱歌笑了”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
+          "category": "热议",
+          "heat": "43951",
+          "url": "https://s.weibo.com/weibo?q=%E8%82%96%E6%88%98%E5%90%AClabubu%E5%94%B1%E6%AD%8C%E7%AC%91%E4%BA%86&t=31&band_rank=15&Refer=top"
+        },
+        {
+          "title": "宝马 奔驰",
+          "desc": "围绕“宝马 奔驰”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
+          "category": "热议",
+          "heat": "43275",
+          "url": "https://s.weibo.com/weibo?q=%E5%AE%9D%E9%A9%AC%20%E5%A5%94%E9%A9%B0&t=31&band_rank=16&Refer=top"
+        },
+        {
+          "title": "关晓彤晒王牌家族合照",
+          "desc": "围绕“关晓彤晒王牌家族合照”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
+          "category": "热议",
+          "heat": "43118",
+          "url": "https://s.weibo.com/weibo?q=%E5%85%B3%E6%99%93%E5%BD%A4%E6%99%92%E7%8E%8B%E7%89%8C%E5%AE%B6%E6%97%8F%E5%90%88%E7%85%A7&t=31&band_rank=17&Refer=top"
+        },
+        {
+          "title": "天蚕土豆回应卖掉斗破苍穹版权",
+          "desc": "围绕“天蚕土豆回应卖掉斗破苍穹版权”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
+          "category": "热议",
+          "heat": "42876",
+          "url": "https://s.weibo.com/weibo?q=%E5%A4%A9%E8%9A%95%E5%9C%9F%E8%B1%86%E5%9B%9E%E5%BA%94%E5%8D%96%E6%8E%89%E6%96%97%E7%A0%B4%E8%8B%8D%E7%A9%B9%E7%89%88%E6%9D%83&t=31&band_rank=18&Refer=top"
+        },
+        {
+          "title": "尚界合作模式调整",
+          "desc": "围绕“尚界合作模式调整”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
+          "category": "热议",
+          "heat": "42303",
+          "url": "https://s.weibo.com/weibo?q=%E5%B0%9A%E7%95%8C%E5%90%88%E4%BD%9C%E6%A8%A1%E5%BC%8F%E8%B0%83%E6%95%B4&t=31&band_rank=19&Refer=top"
+        }
+      ]
+    },
     {
       "slot": "2027-01-02T00:00:00+08:00",
       "label": "01/02 00:00",
@@ -3403,154 +3551,6 @@
           "category": "热议",
           "heat": "239995",
           "url": "https://s.weibo.com/weibo?q=PEL%E8%BD%AC%E4%BC%9A%E5%A1%94%E7%BD%97%E7%89%8C%E5%A4%B1%E6%95%88&t=31&band_rank=17&Refer=top"
-        }
-      ]
-    },
-    {
-      "slot": "2026-12-26T13:00:00+08:00",
-      "label": "12/26 13:00",
-      "shortLabel": "13:00",
-      "summary": "这一小时热搜主要集中在热议、财经话题，用户更关注最新进展、事件影响和可快速理解的背景信息。",
-      "items": [
-        {
-          "title": "中国人均每年吃巧克力不到100克 新",
-          "desc": "围绕“中国人均每年吃巧克力不到100克 新”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
-          "category": "热议",
-          "heat": "1135218",
-          "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E4%BA%BA%E5%9D%87%E6%AF%8F%E5%B9%B4%E5%90%83%E5%B7%A7%E5%85%8B%E5%8A%9B%E4%B8%8D%E5%88%B0100%E5%85%8B&t=31&band_rank=1&Refer=top"
-        },
-        {
-          "title": "存储芯片价格或将反转",
-          "desc": "围绕“存储芯片价格或将反转”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
-          "category": "热议",
-          "heat": "815230",
-          "url": "https://s.weibo.com/weibo?q=%E5%AD%98%E5%82%A8%E8%8A%AF%E7%89%87%E4%BB%B7%E6%A0%BC%E6%88%96%E5%B0%86%E5%8F%8D%E8%BD%AC&t=31&band_rank=1&Refer=top"
-        },
-        {
-          "title": "30项硬举措护航民营经济",
-          "desc": "围绕“30项硬举措护航民营经济”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
-          "category": "热议",
-          "heat": "665855",
-          "url": "https://s.weibo.com/weibo?q=30%E9%A1%B9%E7%A1%AC%E4%B8%BE%E6%8E%AA%E6%8A%A4%E8%88%AA%E6%B0%91%E8%90%A5%E7%BB%8F%E6%B5%8E&t=31&band_rank=2&Refer=top"
-        },
-        {
-          "title": "田曦薇张凌赫 脚尖摩挲 新",
-          "desc": "围绕“田曦薇张凌赫 脚尖摩挲 新”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
-          "category": "热议",
-          "heat": "633919",
-          "url": "https://s.weibo.com/weibo?q=%E7%94%B0%E6%9B%A6%E8%96%87%E5%BC%A0%E5%87%8C%E8%B5%AB%20%E8%84%9A%E5%B0%96%E6%91%A9%E6%8C%B2&t=31&band_rank=3&Refer=top"
-        },
-        {
-          "title": "PEL 新",
-          "desc": "围绕“PEL 新”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
-          "category": "热议",
-          "heat": "407040",
-          "url": "https://s.weibo.com/weibo?q=PEL&t=31&band_rank=4&Refer=top"
-        },
-        {
-          "title": "金价暴跌核心原因",
-          "desc": "围绕“金价暴跌核心原因”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
-          "category": "财经",
-          "heat": "337745",
-          "url": "https://s.weibo.com/weibo?q=%E9%87%91%E4%BB%B7%E6%9A%B4%E8%B7%8C%E6%A0%B8%E5%BF%83%E5%8E%9F%E5%9B%A0&t=31&band_rank=5&Refer=top"
-        },
-        {
-          "title": "喝认养一头牛 祝新年万事牛",
-          "desc": "围绕“喝认养一头牛 祝新年万事牛”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
-          "category": "热议",
-          "heat": "314628",
-          "url": "https://s.weibo.com/weibo?q=%E5%96%9D%E8%AE%A4%E5%85%BB%E4%B8%80%E5%A4%B4%E7%89%9B%20%E7%A5%9D%E6%96%B0%E5%B9%B4%E4%B8%87%E4%BA%8B%E7%89%9B&t=31&band_rank=5&Refer=top"
-        },
-        {
-          "title": "为啥有那么多人相信有假鸡蛋的原因",
-          "desc": "围绕“为啥有那么多人相信有假鸡蛋的原因”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
-          "category": "热议",
-          "heat": "275265",
-          "url": "https://s.weibo.com/weibo?q=%E4%B8%BA%E5%95%A5%E6%9C%89%E9%82%A3%E4%B9%88%E5%A4%9A%E4%BA%BA%E7%9B%B8%E4%BF%A1%E6%9C%89%E5%81%87%E9%B8%A1%E8%9B%8B%E7%9A%84%E5%8E%9F%E5%9B%A0&t=31&band_rank=6&Refer=top"
-        },
-        {
-          "title": "詹姆斯拥抱布朗尼 新",
-          "desc": "围绕“詹姆斯拥抱布朗尼 新”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
-          "category": "热议",
-          "heat": "233056",
-          "url": "https://s.weibo.com/weibo?q=%E8%A9%B9%E5%A7%86%E6%96%AF%E6%8B%A5%E6%8A%B1%E5%B8%83%E6%9C%97%E5%B0%BC&t=31&band_rank=7&Refer=top"
-        },
-        {
-          "title": "向野的我们 新",
-          "desc": "围绕“向野的我们 新”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
-          "category": "热议",
-          "heat": "231865",
-          "url": "https://s.weibo.com/weibo?q=%E5%90%91%E9%87%8E%E7%9A%84%E6%88%91%E4%BB%AC&t=31&band_rank=8&Refer=top"
-        },
-        {
-          "title": "PEL刺激杯总决赛跳点 新",
-          "desc": "围绕“PEL刺激杯总决赛跳点 新”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
-          "category": "热议",
-          "heat": "224249",
-          "url": "https://s.weibo.com/weibo?q=PEL%E5%88%BA%E6%BF%80%E6%9D%AF%E6%80%BB%E5%86%B3%E8%B5%9B%E8%B7%B3%E7%82%B9&t=31&band_rank=9&Refer=top"
-        },
-        {
-          "title": "拆迁款487万不买房住酒店 热",
-          "desc": "围绕“拆迁款487万不买房住酒店 热”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
-          "category": "热议",
-          "heat": "224051",
-          "url": "https://s.weibo.com/weibo?q=%E6%8B%86%E8%BF%81%E6%AC%BE487%E4%B8%87%E4%B8%8D%E4%B9%B0%E6%88%BF%E4%BD%8F%E9%85%92%E5%BA%97&t=31&band_rank=10&Refer=top"
-        },
-        {
-          "title": "22岁乡镇女教师厕所烧炭身亡 热",
-          "desc": "围绕“22岁乡镇女教师厕所烧炭身亡 热”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
-          "category": "热议",
-          "heat": "223713",
-          "url": "https://s.weibo.com/weibo?q=22%E5%B2%81%E4%B9%A1%E9%95%87%E5%A5%B3%E6%95%99%E5%B8%88%E5%8E%95%E6%89%80%E7%83%A7%E7%82%AD%E8%BA%AB%E4%BA%A1&t=31&band_rank=11&Refer=top"
-        },
-        {
-          "title": "后会友期节目组太傲慢了 热",
-          "desc": "围绕“后会友期节目组太傲慢了 热”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
-          "category": "热议",
-          "heat": "223631",
-          "url": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E8%8A%82%E7%9B%AE%E7%BB%84%E5%A4%AA%E5%82%B2%E6%85%A2%E4%BA%86&t=31&band_rank=12&Refer=top"
-        },
-        {
-          "title": "黄多多在妈妈的镜头下更漂亮了",
-          "desc": "围绕“黄多多在妈妈的镜头下更漂亮了”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
-          "category": "热议",
-          "heat": "223209",
-          "url": "https://s.weibo.com/weibo?q=%E9%BB%84%E5%A4%9A%E5%A4%9A%E5%9C%A8%E5%A6%88%E5%A6%88%E7%9A%84%E9%95%9C%E5%A4%B4%E4%B8%8B%E6%9B%B4%E6%BC%82%E4%BA%AE%E4%BA%86&t=31&band_rank=13&Refer=top"
-        },
-        {
-          "title": "乒超空座率近九成",
-          "desc": "围绕“乒超空座率近九成”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
-          "category": "热议",
-          "heat": "223028",
-          "url": "https://s.weibo.com/weibo?q=%E4%B9%92%E8%B6%85%E7%A9%BA%E5%BA%A7%E7%8E%87%E8%BF%91%E4%B9%9D%E6%88%90&t=31&band_rank=14&Refer=top"
-        },
-        {
-          "title": "王者荣耀王昭君 新",
-          "desc": "围绕“王者荣耀王昭君 新”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
-          "category": "热议",
-          "heat": "222629",
-          "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80%E7%8E%8B%E6%98%AD%E5%90%9B&t=31&band_rank=15&Refer=top"
-        },
-        {
-          "title": "李勒优的拼豆店比晋妈的面馆生意好",
-          "desc": "围绕“李勒优的拼豆店比晋妈的面馆生意好”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
-          "category": "热议",
-          "heat": "222209",
-          "url": "https://s.weibo.com/weibo?q=%E6%9D%8E%E5%8B%92%E4%BC%98%E7%9A%84%E6%8B%BC%E8%B1%86%E5%BA%97%E6%AF%94%E6%99%8B%E5%A6%88%E7%9A%84%E9%9D%A2%E9%A6%86%E7%94%9F%E6%84%8F%E5%A5%BD&t=31&band_rank=16&Refer=top"
-        },
-        {
-          "title": "曝ally和韩奎真谈过 新",
-          "desc": "围绕“曝ally和韩奎真谈过 新”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
-          "category": "热议",
-          "heat": "222034",
-          "url": "https://s.weibo.com/weibo?q=%E6%9B%9Dally%E5%92%8C%E9%9F%A9%E5%A5%8E%E7%9C%9F%E8%B0%88%E8%BF%87&t=31&band_rank=17&Refer=top"
-        },
-        {
-          "title": "22岁女教师烧炭轻生民警提供遗书 新",
-          "desc": "围绕“22岁女教师烧炭轻生民警提供遗书 新”的讨论升温，用户主要关注事件背景、最新进展以及对现实生活的直接影响。",
-          "category": "热议",
-          "heat": "221847",
-          "url": "https://s.weibo.com/weibo?q=22%E5%B2%81%E5%A5%B3%E6%95%99%E5%B8%88%E7%83%A7%E7%82%AD%E8%BD%BB%E7%94%9F%E6%B0%91%E8%AD%A6%E6%8F%90%E4%BE%9B%E9%81%97%E4%B9%A6&t=31&band_rank=18&Refer=top"
         }
       ]
     }
